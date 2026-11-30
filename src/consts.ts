@@ -2,7 +2,7 @@ export const SITE_TITLE = "SimSimEEE";
 export const SITE_DESCRIPTION = "MCP 서버, AI 하네스, 개발 자동화 실무 기록";
 /**
  * Service note shown under every post and on the about page.
- * `url` stays empty until the Kmong listing is approved; while it is empty only the template link shows.
+ * `url` is the Kmong listing; if it is emptied, only the template link shows.
  * Keep the wording in sync with projects/teaching/service-cta.md in the personal vault.
  */
 export const SERVICE_CTA = {
@@ -14,6 +14,6 @@ export const SERVICE_CTA = {
     "이 안전장치가 실제로 막는지 검증하는 테스트를 함께 드립니다",
   ],
   linkText: "크몽에서 의뢰하기",
-  url: "",
+  url: "https://kmong.com/gig/877154",
 };
 export const TEMPLATE_REPO = "https://github.com/SimSimEEE/mcp-safe-write-template";
