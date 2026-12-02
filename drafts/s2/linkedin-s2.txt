@@ -1,0 +1,10 @@
+Claude Code 훅으로 "검증 기록이 없으면 커밋 금지"를 걸었는데, `git -C . commit`은 그냥 통과했습니다.
+
+명령 문자열에서 `git commit`을 찾는 패턴이 git의 전역 옵션(-C, -c, --no-pager)을 생각하지 못했습니다. 패턴을 고쳐도 alias나 변수로 부른 git은 문자열만으로는 잡을 수 없었습니다.
+
+그래서 문자열로 못 막는 부분은 git의 pre-commit 훅에 맡겼습니다. 반대로 pre-commit을 건너뛰는 --no-verify는 Claude Code 훅이 잡습니다. 두 장치가 서로의 빈틈을 나눠 맡는 구조입니다.
+
+빠져나가는 변형 8가지와 각 장치의 결과를 표로 정리했습니다.
+https://simsimeee.github.io/posts/hook-pattern-misses-git-c/
+
+#ClaudeCode #Git #AI에이전트
