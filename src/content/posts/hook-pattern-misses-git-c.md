@@ -1,7 +1,7 @@
 ---
 title: "커밋을 막는 훅이 git -C를 놓쳤다"
 description: "명령 문자열로 git commit을 잡는 훅은 옵션이 끼거나 git을 다르게 부르면 빠져나간다. 빠져나가는 변형을 직접 넣어 보고, 문자열로 못 막는 것은 git의 pre-commit 훅에 맡긴 기록."
-published: 2026-12-02
+published: 2026-12-03
 tags: ["claude-code", "hooks", "git"]
 ---
 
