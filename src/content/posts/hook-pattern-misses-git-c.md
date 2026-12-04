@@ -61,3 +61,5 @@ grep -qE '(^|[;&|[:space:]])git([[:space:]]+[^;&|]*)?[[:space:]]commit([[:space:
 - 문자열로 닫을 수 없는 변형이 남으면, 실행 시점에 도는 장치(git 훅, CI)를 함께 둡니다.
 
 예제 스크립트는 빈 저장소에서 직접 돌려 확인했습니다. 훅으로 규칙을 강제하는 전체 과정은 [CLAUDE.md에 적은 규칙은 왜 안 지켜질까: 훅으로 강제하는 법](https://simsimeee.github.io/posts/claude-code-hooks-enforce-rules/)에 있습니다.
+
+이 글은 [velog](https://velog.io/@simsime/%EC%BB%A4%EB%B0%8B%EC%9D%84-%EB%A7%89%EB%8A%94-%ED%9B%85%EC%9D%B4-git-C%EB%A5%BC-%EB%86%93%EC%B3%A4%EB%8B%A4)에도 올렸습니다.
