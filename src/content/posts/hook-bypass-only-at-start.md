@@ -93,3 +93,5 @@ print("bypass" if found and call else "gate")
 - "막는 쪽으로 틀리니 괜찮다"고 적어 둔 구멍은 실제로 어느 쪽으로 열리는지 재현해 봅니다.
 
 예제의 두 판정은 위 표의 명령들을 넣어 직접 돌려 확인했습니다. 실제 수정은 [harness-engine #34](https://github.com/SimSimEEE/harness-engine/pull/34)에 있습니다. 명령 문자열 검사가 옵션 변형을 놓친 다른 사례는 [커밋을 막는 훅이 git -C를 놓쳤다](https://simsimeee.github.io/posts/hook-pattern-misses-git-c/)에 있습니다.
+
+이 글은 [velog](https://velog.io/@simsime/%ED%9B%85-%EC%9A%B0%ED%9A%8C%EB%8A%94-%EB%AA%85%EB%A0%B9-%EB%A7%A8-%EC%95%9E%EC%9D%98-%EB%B3%80%EC%88%98-%ED%95%A0%EB%8B%B9%EC%97%90%EC%84%9C%EB%A7%8C-%EC%9D%B8%EC%A0%95%ED%95%9C%EB%8B%A4)에도 올렸습니다.
