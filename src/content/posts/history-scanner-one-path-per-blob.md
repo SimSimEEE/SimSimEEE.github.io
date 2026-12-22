@@ -76,3 +76,5 @@ acme-widgets.txt
 - 스캐너 테스트에는 내용이 서로 다른 파일만 넣기 쉽습니다. 같은 내용을 다른 경로에 둔 경우를 따로 넣습니다.
 
 위 출력은 git 2.53.0에서 직접 돌려 확인했습니다. 실제 수정과 테스트는 [mcp-safe-write-template #6](https://github.com/SimSimEEE/mcp-safe-write-template/pull/6)에 있습니다. 레포를 공개하기 전에 스캐너가 보지 않는 다른 곳은 [PR 본문의 수정 이력도 함께 공개된다](https://simsimeee.github.io/posts/pr-edit-history-is-public/)에 적었습니다.
+
+이 글은 [velog](https://velog.io/@simsime/%ED%8C%8C%EC%9D%BC-%EB%82%B4%EC%9A%A9-%ED%95%98%EB%82%98%EC%97%90-%EA%B2%BD%EB%A1%9C-%ED%95%98%EB%82%98-%EC%9D%B4%EB%A0%A5-%EC%8A%A4%EC%BA%90%EB%84%88%EC%9D%98-%ED%95%A8%EC%A0%95)에도 올렸습니다.
